@@ -1,0 +1,21 @@
+# Ignore build output
+/build/
+/sdkconfig
+/sdkconfig.old
+
+# Ignore compiled Python files
+*.pyc
+__pycache__/
+
+# Ignore IDF environment files
+/.vscode/
+/.idea/
+/CMakeFiles/
+/CMakeCache.txt
+/Makefile
+/*.cmake
+
+# Ignore logs and temporary files
+*.log
+*.tmp
+*.bak

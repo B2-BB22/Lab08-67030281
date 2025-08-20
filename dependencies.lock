@@ -1,0 +1,36 @@
+dependencies:
+  Display:
+    component_hash: b3dd02e4999f7c6689da46ea2077e4bdb333c66e81b509f723afc5630516b5a4
+    dependencies: []
+    source:
+      git: https://github.com/Arthtitaya13032006/Lab-08-67030260.git
+      path: .
+      type: git
+    version: 1203502378b8b1679f18fa22085fbcd38f908d17
+  LED:
+    component_hash: b72fff5c788de0f6dd49ba014a953a07b2204b2087becd33413c63dfaf5b95cc
+    dependencies: []
+    source:
+      git: https://github.com/B2-BB22/Lab08-component-LED.git
+      path: .
+      type: git
+    version: c6c8a25353446bcdcefb06ee615269efa7434198
+  idf:
+    source:
+      type: idf
+    version: 6.0.0
+  sensor:
+    component_hash: c94ad4ae46babc31e320361d68942986326151570eff06dc6e51193c572becf3
+    dependencies: []
+    source:
+      git: https://github.com/rattapum1269/Lab08-component-67030338.git
+      path: .
+      type: git
+    version: 42568f6bf88230ef5b30aa54d6e100893743cc7d
+direct_dependencies:
+- Display
+- LED
+- sensor
+manifest_hash: 9d39b5f19d08f768029985f6a1ba2262095f248d7d31e047fbae9021f9a24cab
+target: esp32
+version: 2.0.0
